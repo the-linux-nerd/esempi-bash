@@ -1,4 +1,7 @@
 # l'espansione dei parametri in bash
+
+📺 [il video su YouTube](https://www.youtube.com/watch?v=EmvFLRQDPos) · 📝 [l'articolo su www.thelinuxnerd.it](https://www.thelinuxnerd.it/gnu-linux-lespansione-dei-parametri-in-bash/)
+
 Con `$variabile` la shell sostituisce il nome col valore. Con le graffe `${...}` si possono fare molte cose in più:
 valori di default, controlli, estrarre o sostituire pezzi di stringa, cambiare maiuscole e minuscole.
 Tutti gli esempi sono in [espansione-parametri.sh](espansione-parametri.sh).
