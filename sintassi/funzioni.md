@@ -1,4 +1,14 @@
 # funzioni
+
+📺 [il video su YouTube](https://www.youtube.com/watch?v=B8NxRtszOIs) · 📝 [l'articolo su www.thelinuxnerd.it](https://www.thelinuxnerd.it/scripting-bash-le-funzioni/)
+
+## installazione
+
+```
+sudo apt install bash
+```
+di solito è già installato.
+
 Possiamo immaginare le funzioni in Bash come dei sotto script, in grado di ricevere argomenti e restituire un risultato.
 
 ## esempio #1

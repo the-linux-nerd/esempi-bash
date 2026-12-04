@@ -2,6 +2,13 @@
 
 📺 [il video su YouTube](https://www.youtube.com/watch?v=Af0FqaLEcGQ) · 📝 [l'articolo su www.thelinuxnerd.it](https://www.thelinuxnerd.it/gnu-linux-espansione-delle-parentesi-in-bash/)
 
+## installazione
+
+```
+sudo apt install bash
+```
+di solito è già installato.
+
 La brace expansion genera stringhe arbitrarie a partire da una lista o da una sequenza fra parentesi graffe.
 Serve per nomi di file, cartelle, qualsiasi elenco. Lo script con tutti gli esempi è [espansione-parentesi.sh](espansione-parentesi.sh).
 

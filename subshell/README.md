@@ -2,6 +2,13 @@
 
 📺 [il video su YouTube](https://www.youtube.com/watch?v=j6eFoaYDuLw) · 📝 [l'articolo su www.thelinuxnerd.it](https://www.thelinuxnerd.it/gnu-linux-utilizzare-le-subshell/)
 
+## installazione
+
+```
+sudo apt install bash
+```
+di solito è già installato.
+
 Sostanzialmente una subshell è una shell che viene aperta all'interno di un'altra shell, come per esempio uno script bash.
 Questo consente di ottenere diversi effetti, come la parallelizzazione delle esecuzioni e la sostituzione dei comandi.
 
